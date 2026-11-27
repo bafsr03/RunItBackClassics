@@ -42,6 +42,7 @@
     {% endif %}
 
     {{ content_for_header }}
+    {%- render 'bould-analytics' -%}
     {% # theme-check-enable RemoteAsset %}
 
     {{- 'runitback-custom.css' | asset_url | stylesheet_tag -}}
